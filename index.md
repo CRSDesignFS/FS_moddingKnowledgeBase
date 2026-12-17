@@ -1,4 +1,3 @@
----
 # **FS25 Modding Knowledge Base**
 
 ## General Tooling and Setup
