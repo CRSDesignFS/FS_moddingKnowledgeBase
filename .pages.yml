@@ -17,7 +17,7 @@
       "name": "standards",
       "label": "Modelling fixes",
       "type": "file",
-      "path": "docs/contribute.md",
+      "path": "Knowledge/Standards.md",
       "fields": [
         {
           "name": "body",
@@ -30,7 +30,7 @@
       "name": "contribute",
       "label": "Contribute",
       "type": "file",
-      "path": "Knowledge/Standards.md",
+      "path": "docs/contribute.md",
       "fields": [
         {
           "name": "body",
