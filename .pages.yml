@@ -38,6 +38,110 @@
           "type": "rich-text"
         }
       ]
+    },
+    {
+      "name": "blender-openings",
+      "label": "Door openings",
+      "type": "file",
+      "path": "docs/blender/openings.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    },
+    {
+      "name": "blender-lod",
+      "label": "LODs and collisions",
+      "type": "file",
+      "path": "docs/blender/lod.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    },
+    {
+      "name": "giants-editor-spacing",
+      "label": "Tree spacing",
+      "type": "file",
+      "path": "docs/giants-editor/spacing.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    },
+    {
+      "name": "shaders-snow",
+      "label": "Indoor snow and UVs",
+      "type": "file",
+      "path": "docs/shaders/snow.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    },
+    {
+      "name": "shaders-decals",
+      "label": "Alpha road markings",
+      "type": "file",
+      "path": "docs/shaders/decals.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    },
+    {
+      "name": "scripting-fences",
+      "label": "Post and rail fences",
+      "type": "file",
+      "path": "docs/scripting/fences.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    },
+    {
+      "name": "mapping-foliage",
+      "label": "Foliage at map borders",
+      "type": "file",
+      "path": "docs/mapping/foliage.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    },
+    {
+      "name": "troubleshooting-diagnosis",
+      "label": "Find a fix",
+      "type": "file",
+      "path": "docs/troubleshooting/diagnosis.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
     }
   ]
 }

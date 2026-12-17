@@ -1,17 +1,18 @@
----
----
 # FS25 modding guides
 
-Practical fixes from building The Cotswolds 4× map. Each entry includes a check you can repeat on your own asset.
+Field notes from building The Cotswolds 4× map. [Find a fix by symptom](docs/troubleshooting/diagnosis.md) or follow a workflow below.
 
-## Find a fix test
+## Build a placeable
 
-| Symptom | Where to start |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
-| Snow appears on interior walls | [Building Shader and UV channels](Knowledge/Standards.md#uv-001-fs25-building-shader-indoor-snow) |
-| Road markings disappear as you orbit in Blender | [Alpha decals in Blender 5.1](Knowledge/Standards.md#mat-001-blender-51-viewport-decals) |
-| Reversing a fence moves the first post away from a gate | [Post and rail tool V5](Knowledge/Standards.md#fence-001-post-and-rail) |
+Start with [a door opening that fits the frame](docs/blender/openings.md). Then [check LODs and collisions](docs/blender/lod.md) and [keep snow off interior walls](docs/shaders/snow.md).
 
-## Share a result
+## Work on the map
 
-[Suggest a correction or document a new technique](docs/contribute.md). Include the software version and the steps another modder can use to check your result.
+- [GIANTS Editor](docs/giants-editor/spacing.md) — test tree spacing on a clean patch.
+- [Mapping](docs/mapping/foliage.md) — trace a bare strip along the terrain edge.
+- [Materials](docs/shaders/decals.md) — keep road markings visible while orbiting in Blender.
+- [Scripts and tools](docs/scripting/fences.md) — reverse a fence while keeping its first post at the gate.
+
+## Check the evidence
+
+[Confirmed modelling rules](Knowledge/Standards.md) record the original fixes and their limits. [Contribute a fix](docs/contribute.md) explains how to share a repeatable test.

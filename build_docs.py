@@ -10,6 +10,14 @@ pages = {
     "index.md": "home",
     "docs/contribute.md": "contribute",
     "Knowledge/Standards.md": "standards",
+    "docs/blender/openings.md": "blender-openings",
+    "docs/blender/lod.md": "blender-lod",
+    "docs/giants-editor/spacing.md": "giants-editor-spacing",
+    "docs/shaders/snow.md": "shaders-snow",
+    "docs/shaders/decals.md": "shaders-decals",
+    "docs/scripting/fences.md": "scripting-fences",
+    "docs/mapping/foliage.md": "mapping-foliage",
+    "docs/troubleshooting/diagnosis.md": "troubleshooting-diagnosis",
 }
 cms_base = "https://app.pagescms.org/github/CRSDesignFS/FS_moddingKnowledgeBase/main/file/"
 

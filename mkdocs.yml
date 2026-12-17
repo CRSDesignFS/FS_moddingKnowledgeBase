@@ -1,4 +1,4 @@
-site_name: CRS Design · FS25 Modding
+site_name: CRS Design | FS25 Modding
 site_url: https://crsdesignfs.github.io/FS_moddingKnowledgeBase/
 repo_url: https://github.com/CRSDesignFS/FS_moddingKnowledgeBase
 edit_uri: edit/main/
@@ -7,6 +7,8 @@ use_directory_urls: false
 theme:
   name: material
   features:
+    - navigation.sections
+    - navigation.expand
     - content.action.edit
     - content.code.copy
   palette:
@@ -24,5 +26,20 @@ plugins:
   - search
 nav:
   - Home: index.md
-  - Modelling fixes: Knowledge/Standards.md
-  - Contribute: docs/contribute.md
+  - Blender:
+      - Door openings: docs/blender/openings.md
+      - LODs and collisions: docs/blender/lod.md
+  - GIANTS Editor:
+      - Tree spacing: docs/giants-editor/spacing.md
+  - Materials and shaders:
+      - Indoor snow and UVs: docs/shaders/snow.md
+      - Alpha road markings: docs/shaders/decals.md
+  - Scripts and tools:
+      - Post and rail fences: docs/scripting/fences.md
+  - Mapping:
+      - Foliage at map borders: docs/mapping/foliage.md
+  - Troubleshooting:
+      - Find a fix: docs/troubleshooting/diagnosis.md
+  - Reference:
+      - Modelling fixes: Knowledge/Standards.md
+      - Contribute: docs/contribute.md
