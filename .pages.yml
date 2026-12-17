@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "name": "home",
+      "label": "Home",
+      "type": "file",
+      "path": "index.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    },
+    {
+      "name": "standards",
+      "label": "Modelling fixes",
+      "type": "file",
+      "path": "docs/contribute.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    },
+    {
+      "name": "contribute",
+      "label": "Contribute",
+      "type": "file",
+      "path": "Knowledge/Standards.md",
+      "fields": [
+        {
+          "name": "body",
+          "label": "Page content",
+          "type": "rich-text"
+        }
+      ]
+    }
+  ]
+}
