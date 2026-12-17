@@ -1,6 +1,6 @@
 ---
 ---
-# **FS25 Modding Knowledge Base**
+# **Farming Simulator Modding Knowledge Base**
 
 ## General Tooling and Setup
 
