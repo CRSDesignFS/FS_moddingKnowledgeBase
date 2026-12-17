@@ -1,7 +1,5 @@
 ---
 ---
-![](https://www.facebook.com/photo/?fbid=122189293082467052&set=a.122098017194467052)
-
 # **FS25 Modding Knowledge Base**
 
 ## General Tooling and Setup
