@@ -31,11 +31,12 @@
 - [i3D Importing and Exporting](docs/general-tooling-and-setup/blender/i3d-importing-and-exporting.md)
 - [Useful Addons](docs/general-tooling-and-setup/blender/useful-addons.md)
 
-- **Substance Painter**
-  - [Project Settings](docs/general-tooling-and-setup/substance-painter/project-settings.md)
-  - [Bake Textures](docs/general-tooling-and-setup/substance-painter/bake-textures.md)
-  - [Smart Materials](docs/general-tooling-and-setup/substance-painter/smart-materials.md)
-  - [Export Settings](docs/general-tooling-and-setup/substance-painter/export-settings.md)
+### **Substance Painter**
+
+- [Project Settings](docs/general-tooling-and-setup/substance-painter/project-settings.md)
+- [Bake Textures](docs/general-tooling-and-setup/substance-painter/bake-textures.md)
+- [Smart Materials](docs/general-tooling-and-setup/substance-painter/smart-materials.md)
+- [Export Settings](docs/general-tooling-and-setup/substance-painter/export-settings.md)
 
 ## Vehicles and Tools
 
