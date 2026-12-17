@@ -11,3 +11,5 @@ Added a Pages CMS trial for the three published Markdown files. GitHub edit link
 Chris confirmed the Pages CMS trial. Corrected the reversed Modelling fixes and Contribute paths. Added a visual editor button to staged pages and checks for both editor links.
 
 Chris confirmed the visual editor buttons work. Prepared eight guides for local review, grouped by discipline. Preserved existing page URLs and added CMS entries. No internal notes or script files are included in the site build.
+
+Replaced the initial guide navigation with Chris's four subject groups and 57 title-only articles. The folder tree and Pages CMS groups match. The build derives navigation from .pages.yml. Preserved the first homepage and eight guides in Archive/initial-guides. Standards and contribution notes remain in place outside the new site. Previous article URLs are retired.

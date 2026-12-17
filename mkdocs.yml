@@ -7,8 +7,7 @@ use_directory_urls: false
 theme:
   name: material
   features:
-    - navigation.sections
-    - navigation.expand
+    - navigation.tabs
     - content.action.edit
     - content.code.copy
   palette:
@@ -24,22 +23,4 @@ theme:
         name: Switch to light mode
 plugins:
   - search
-nav:
-  - Home: index.md
-  - Blender:
-      - Door openings: docs/blender/openings.md
-      - LODs and collisions: docs/blender/lod.md
-  - GIANTS Editor:
-      - Tree spacing: docs/giants-editor/spacing.md
-  - Materials and shaders:
-      - Indoor snow and UVs: docs/shaders/snow.md
-      - Alpha road markings: docs/shaders/decals.md
-  - Scripts and tools:
-      - Post and rail fences: docs/scripting/fences.md
-  - Mapping:
-      - Foliage at map borders: docs/mapping/foliage.md
-  - Troubleshooting:
-      - Find a fix: docs/troubleshooting/diagnosis.md
-  - Reference:
-      - Modelling fixes: Knowledge/Standards.md
-      - Contribute: docs/contribute.md
+# build_docs.py generates navigation from the Pages CMS groups.

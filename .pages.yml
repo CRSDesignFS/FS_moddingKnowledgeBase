@@ -14,132 +14,806 @@
       ]
     },
     {
-      "name": "standards",
-      "label": "Modelling fixes",
-      "type": "file",
-      "path": "Knowledge/Standards.md",
-      "fields": [
+      "name": "general-tooling-and-setup",
+      "label": "General Tooling and Setup",
+      "type": "group",
+      "items": [
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
+          "name": "general-tooling-and-setup-giants-editor",
+          "label": "GIANTS Editor",
+          "type": "group",
+          "items": [
+            {
+              "name": "general-tooling-and-setup-giants-editor-setup-and-preferences",
+              "label": "Setup and Preferences",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/giants-editor/setup-and-preferences.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-giants-editor-naming-conventions",
+              "label": "Naming Conventions",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/giants-editor/naming-conventions.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-giants-editor-windows",
+              "label": "Windows",
+              "type": "group",
+              "items": [
+                {
+                  "name": "general-tooling-and-setup-giants-editor-windows-scenegraph",
+                  "label": "Scenegraph",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/giants-editor/windows/scenegraph.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-giants-editor-windows-attributes",
+                  "label": "Attributes",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/giants-editor/windows/attributes.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-giants-editor-windows-material-editing",
+                  "label": "Material Editing",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/giants-editor/windows/material-editing.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-giants-editor-windows-terrain-editing",
+                  "label": "Terrain Editing",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/giants-editor/windows/terrain-editing.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-giants-editor-windows-procedural-placement",
+                  "label": "Procedural Placement",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/giants-editor/windows/procedural-placement.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-giants-editor-windows-scripting",
+                  "label": "Scripting",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/giants-editor/windows/scripting.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-giants-editor-import-and-export",
+              "label": "Import and Export",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/giants-editor/import-and-export.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "general-tooling-and-setup-blender",
+          "label": "Blender",
+          "type": "group",
+          "items": [
+            {
+              "name": "general-tooling-and-setup-blender-setup-and-preferences",
+              "label": "Setup and Preferences",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/blender/setup-and-preferences.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-blender-naming-conventions",
+              "label": "Naming Conventions",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/blender/naming-conventions.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-blender-editor-panels",
+              "label": "Editor Panels",
+              "type": "group",
+              "items": [
+                {
+                  "name": "general-tooling-and-setup-blender-editor-panels-outliner",
+                  "label": "Outliner",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/blender/editor-panels/outliner.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-blender-editor-panels-properties",
+                  "label": "Properties",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/blender/editor-panels/properties.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-blender-editor-panels-3d-viewport",
+                  "label": "3D Viewport",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/blender/editor-panels/3d-viewport.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-blender-editor-panels-uv-editor",
+                  "label": "UV Editor",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/blender/editor-panels/uv-editor.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-blender-editor-panels-shader-editor",
+                  "label": "Shader Editor",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/blender/editor-panels/shader-editor.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                },
+                {
+                  "name": "general-tooling-and-setup-blender-editor-panels-scripting",
+                  "label": "Scripting",
+                  "type": "file",
+                  "path": "docs/general-tooling-and-setup/blender/editor-panels/scripting.md",
+                  "fields": [
+                    {
+                      "name": "body",
+                      "label": "Page content",
+                      "type": "rich-text"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-blender-i3d-importing-and-exporting",
+              "label": "i3D Importing and Exporting",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/blender/i3d-importing-and-exporting.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-blender-useful-addons",
+              "label": "Useful Addons",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/blender/useful-addons.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "general-tooling-and-setup-substance-painter",
+          "label": "Substance Painter",
+          "type": "group",
+          "items": [
+            {
+              "name": "general-tooling-and-setup-substance-painter-project-settings",
+              "label": "Project Settings",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/substance-painter/project-settings.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-substance-painter-bake-textures",
+              "label": "Bake Textures",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/substance-painter/bake-textures.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-substance-painter-smart-materials",
+              "label": "Smart Materials",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/substance-painter/smart-materials.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            },
+            {
+              "name": "general-tooling-and-setup-substance-painter-export-settings",
+              "label": "Export Settings",
+              "type": "file",
+              "path": "docs/general-tooling-and-setup/substance-painter/export-settings.md",
+              "fields": [
+                {
+                  "name": "body",
+                  "label": "Page content",
+                  "type": "rich-text"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
     {
-      "name": "contribute",
-      "label": "Contribute",
-      "type": "file",
-      "path": "docs/contribute.md",
-      "fields": [
+      "name": "vehicles-and-tools",
+      "label": "Vehicles and Tools",
+      "type": "group",
+      "items": [
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
+          "name": "vehicles-and-tools-modelling",
+          "label": "Modelling",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/modelling.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-uv-mapping",
+          "label": "UV Mapping",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/uv-mapping.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-materials-and-textures",
+          "label": "Materials and Textures",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/materials-and-textures.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-skinning-and-animation",
+          "label": "Skinning and Animation",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/skinning-and-animation.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-vertex-paint",
+          "label": "Vertex Paint",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/vertex-paint.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-lods",
+          "label": "LODs",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/lods.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-collisions",
+          "label": "Collisions",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/collisions.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-shaders",
+          "label": "Shaders",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/shaders.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-vmask",
+          "label": "vMask",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/vmask.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-in-gaming",
+          "label": "In-Gaming",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/in-gaming.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "vehicles-and-tools-testing",
+          "label": "Testing",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/testing.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
         }
       ]
     },
     {
-      "name": "blender-openings",
-      "label": "Door openings",
-      "type": "file",
-      "path": "docs/blender/openings.md",
-      "fields": [
+      "name": "placeables-and-props",
+      "label": "Placeables and Props",
+      "type": "group",
+      "items": [
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
+          "name": "placeables-and-props-modelling",
+          "label": "Modelling",
+          "type": "file",
+          "path": "docs/placeables-and-props/modelling.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-uv-mapping",
+          "label": "UV Mapping",
+          "type": "file",
+          "path": "docs/placeables-and-props/uv-mapping.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-materials-and-textures",
+          "label": "Materials and Textures",
+          "type": "file",
+          "path": "docs/placeables-and-props/materials-and-textures.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-animation",
+          "label": "Animation",
+          "type": "file",
+          "path": "docs/placeables-and-props/animation.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-vertex-paint",
+          "label": "Vertex Paint",
+          "type": "file",
+          "path": "docs/placeables-and-props/vertex-paint.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-lods",
+          "label": "LODs",
+          "type": "file",
+          "path": "docs/placeables-and-props/lods.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-collisions",
+          "label": "Collisions",
+          "type": "file",
+          "path": "docs/placeables-and-props/collisions.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-seasonal-variations",
+          "label": "Seasonal Variations",
+          "type": "file",
+          "path": "docs/placeables-and-props/seasonal-variations.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-shaders",
+          "label": "Shaders",
+          "type": "file",
+          "path": "docs/placeables-and-props/shaders.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-building-mask",
+          "label": "Building Mask",
+          "type": "file",
+          "path": "docs/placeables-and-props/building-mask.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-in-gaming",
+          "label": "In-Gaming",
+          "type": "file",
+          "path": "docs/placeables-and-props/in-gaming.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "placeables-and-props-testing",
+          "label": "Testing",
+          "type": "file",
+          "path": "docs/placeables-and-props/testing.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
         }
       ]
     },
     {
-      "name": "blender-lod",
-      "label": "LODs and collisions",
-      "type": "file",
-      "path": "docs/blender/lod.md",
-      "fields": [
+      "name": "map-making",
+      "label": "Map Making",
+      "type": "group",
+      "items": [
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
-        }
-      ]
-    },
-    {
-      "name": "giants-editor-spacing",
-      "label": "Tree spacing",
-      "type": "file",
-      "path": "docs/giants-editor/spacing.md",
-      "fields": [
+          "name": "map-making-terrain",
+          "label": "Terrain",
+          "type": "file",
+          "path": "docs/map-making/terrain.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
-        }
-      ]
-    },
-    {
-      "name": "shaders-snow",
-      "label": "Indoor snow and UVs",
-      "type": "file",
-      "path": "docs/shaders/snow.md",
-      "fields": [
+          "name": "map-making-foliage",
+          "label": "Foliage",
+          "type": "file",
+          "path": "docs/map-making/foliage.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
-        }
-      ]
-    },
-    {
-      "name": "shaders-decals",
-      "label": "Alpha road markings",
-      "type": "file",
-      "path": "docs/shaders/decals.md",
-      "fields": [
+          "name": "map-making-environment",
+          "label": "Environment",
+          "type": "file",
+          "path": "docs/map-making/environment.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
-        }
-      ]
-    },
-    {
-      "name": "scripting-fences",
-      "label": "Post and rail fences",
-      "type": "file",
-      "path": "docs/scripting/fences.md",
-      "fields": [
+          "name": "map-making-fields",
+          "label": "Fields",
+          "type": "file",
+          "path": "docs/map-making/fields.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
-        }
-      ]
-    },
-    {
-      "name": "mapping-foliage",
-      "label": "Foliage at map borders",
-      "type": "file",
-      "path": "docs/mapping/foliage.md",
-      "fields": [
+          "name": "map-making-roads",
+          "label": "Roads",
+          "type": "file",
+          "path": "docs/map-making/roads.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
-        }
-      ]
-    },
-    {
-      "name": "troubleshooting-diagnosis",
-      "label": "Find a fix",
-      "type": "file",
-      "path": "docs/troubleshooting/diagnosis.md",
-      "fields": [
+          "name": "map-making-farms",
+          "label": "Farms",
+          "type": "file",
+          "path": "docs/map-making/farms.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
         {
-          "name": "body",
-          "label": "Page content",
-          "type": "rich-text"
+          "name": "map-making-fences",
+          "label": "Fences",
+          "type": "file",
+          "path": "docs/map-making/fences.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "map-making-walls",
+          "label": "Walls",
+          "type": "file",
+          "path": "docs/map-making/walls.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "map-making-gates",
+          "label": "Gates",
+          "type": "file",
+          "path": "docs/map-making/gates.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "map-making-procedural-placement",
+          "label": "Procedural Placement",
+          "type": "file",
+          "path": "docs/map-making/procedural-placement.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
+          "name": "map-making-spline-placement",
+          "label": "Spline Placement",
+          "type": "file",
+          "path": "docs/map-making/spline-placement.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
         }
       ]
     }

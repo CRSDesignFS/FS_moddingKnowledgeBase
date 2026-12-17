@@ -1,33 +1,45 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import json
-import shutil
+import re
 import subprocess
 import sys
 
 root = Path(__file__).resolve().parent
-pages = {
-    "index.md": "home",
-    "docs/contribute.md": "contribute",
-    "Knowledge/Standards.md": "standards",
-    "docs/blender/openings.md": "blender-openings",
-    "docs/blender/lod.md": "blender-lod",
-    "docs/giants-editor/spacing.md": "giants-editor-spacing",
-    "docs/shaders/snow.md": "shaders-snow",
-    "docs/shaders/decals.md": "shaders-decals",
-    "docs/scripting/fences.md": "scripting-fences",
-    "docs/mapping/foliage.md": "mapping-foliage",
-    "docs/troubleshooting/diagnosis.md": "troubleshooting-diagnosis",
-}
 cms_base = "https://app.pagescms.org/github/CRSDesignFS/FS_moddingKnowledgeBase/main/file/"
 
 
+def read_navigation(entries, pages, folders=()):
+    """Mirror the CMS groups and restrict staging to their matching article paths."""
+    nav = []
+    for entry in entries:
+        label, slug = entry["label"], entry["name"]
+        if entry["type"] == "group":
+            folder = re.sub("[^a-z0-9]+", "-", label.lower())
+            if not folder:
+                raise ValueError(label)
+            child = read_navigation(entry["items"], pages, folders + (folder,))
+        else:
+            child = entry["path"]
+            expected = "index.md"
+            if folders:
+                stem = re.sub("[^a-z0-9]+", "-", label.lower())
+                expected = "/".join(("docs", *folders, stem)) + ".md"
+            if (entry["type"] != "file" or child != expected or child in pages
+                    or slug in pages.values() or not re.fullmatch("[a-z0-9-]+", slug)):
+                raise ValueError(f"Invalid or duplicate CMS mapping: {slug} -> {child}")
+            pages[child] = slug
+        nav.append({label: child})
+    return nav
+
+
+pages = {}
+cms = json.loads((root / ".pages.yml").read_text(encoding="utf8"))
+navigation = read_navigation(cms["content"], pages)
+
+
 def stage_pages(content):
-    # Preserve repository paths so GitHub edit links point at the originals.
-    entries = json.loads((root / ".pages.yml").read_text(encoding="utf8"))["content"]
     for name, slug in pages.items():
-        if [e["path"] for e in entries if e["name"] == slug] != [name]:
-            raise ValueError(f"Check Pages CMS mapping for {slug}: expected {name}")
         source = root / name
         if source.resolve() != source:
             raise ValueError(name)
@@ -44,7 +56,8 @@ if __name__ == "__main__":
         stage = Path(directory)
         stage_pages(stage / "content")
         config = stage / "mkdocs.yml"
-        shutil.copyfile(root / config.name, config)
+        base = (root / config.name).read_text(encoding="utf8")
+        config.write_text(base.rstrip() + "\nnav: " + json.dumps(navigation) + "\n", encoding="utf8")
         subprocess.run([sys.executable, "-m", "mkdocs", "build", "--strict",
                         "-f", str(config), "-d", str(root / "site")], check=True)
         for name in pages:
