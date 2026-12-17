@@ -1,0 +1,28 @@
+site_name: CRS Design · FS25 Modding
+site_url: https://crsdesignfs.github.io/FS_moddingKnowledgeBase/
+repo_url: https://github.com/CRSDesignFS/FS_moddingKnowledgeBase
+edit_uri: edit/main/
+docs_dir: content
+use_directory_urls: false
+theme:
+  name: material
+  features:
+    - content.action.edit
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+plugins:
+  - search
+nav:
+  - Home: index.md
+  - Modelling fixes: Knowledge/Standards.md
+  - Contribute: docs/contribute.md
