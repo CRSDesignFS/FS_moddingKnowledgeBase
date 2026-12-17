@@ -15,3 +15,5 @@ Chris confirmed the visual editor buttons work. Prepared eight guides for local 
 Replaced the initial guide navigation with Chris's four subject groups and 57 title-only articles. The folder tree and Pages CMS groups match. The build derives navigation from .pages.yml. Preserved the first homepage and eight guides in Archive/initial-guides. Standards and contribution notes remain in place outside the new site. Previous article URLs are retired.
 
 Enabled directory URLs. The build checks each page at its new location and writes redirects for existing article bookmarks.
+
+Forward homepage directory visits to index.html, preserving query strings and anchors. Article URLs retain trailing slashes.

@@ -60,7 +60,18 @@ def check_page(site, name):
         raise RuntimeError(f"Missing GitHub edit link for {name}")
     if f'href="{cms_base}{pages[name]}"' not in html:
         raise RuntimeError(f"Missing Pages CMS edit link for {name}")
-    if output != old:
+    if name == "index.md":
+        # GitHub Pages serves this file at both / and /index.html.
+        # Only redirect the directory request, preserving search and anchor links.
+        redirect = (
+            '<script>if (location.pathname.endsWith("/")) {'
+            'location.replace("index.html" + location.search + location.hash);'
+            '}</script>'
+        )
+        if "<head>" not in html:
+            raise RuntimeError("Missing homepage head")
+        output.write_text(html.replace("<head>", "<head>" + redirect, 1), encoding="utf8")
+    elif output != old:
         # Keep bookmarks working under the GitHub Pages project prefix.
         url = f"./{old.stem}/"
         old.write_text(
