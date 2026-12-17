@@ -3,7 +3,7 @@ site_url: https://crsdesignfs.github.io/FS_moddingKnowledgeBase/
 repo_url: https://github.com/CRSDesignFS/FS_moddingKnowledgeBase
 edit_uri: edit/main/
 docs_dir: content
-use_directory_urls: false
+use_directory_urls: true
 theme:
   name: material
   features:

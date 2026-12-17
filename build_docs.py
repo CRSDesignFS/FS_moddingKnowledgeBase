@@ -51,6 +51,26 @@ def stage_pages(content):
         target.write_text(f"{body}\n\n---\n\n{button}\n", encoding="utf8")
 
 
+def check_page(site, name):
+    old = site / Path(name).with_suffix(".html")
+    output = old if old.name == "index.html" else old.with_suffix("") / "index.html"
+
+    html = output.read_text(encoding="utf8")
+    if "/edit/main/" + name not in html:
+        raise RuntimeError(f"Missing GitHub edit link for {name}")
+    if f'href="{cms_base}{pages[name]}"' not in html:
+        raise RuntimeError(f"Missing Pages CMS edit link for {name}")
+    if output != old:
+        # Keep bookmarks working under the GitHub Pages project prefix.
+        url = f"./{old.stem}/"
+        old.write_text(
+            '<!doctype html><meta charset="utf-8"><title>Page moved</title>'
+            f'<link rel="canonical" href="{url}">'
+            f'<script>location.replace("{url}" + location.search + location.hash)</script>'
+            f'<meta http-equiv="refresh" content="0;url={url}">'
+            f'<a href="{url}">Open the new page</a>', encoding="utf8")
+
+
 if __name__ == "__main__":
     with TemporaryDirectory(dir=root) as directory:
         stage = Path(directory)
@@ -61,8 +81,4 @@ if __name__ == "__main__":
         subprocess.run([sys.executable, "-m", "mkdocs", "build", "--strict",
                         "-f", str(config), "-d", str(root / "site")], check=True)
         for name in pages:
-            html = (root / "site" / Path(name).with_suffix(".html")).read_text(encoding="utf8")
-            if "/edit/main/" + name not in html:
-                raise RuntimeError(f"Missing GitHub edit link for {name}")
-            if f'href="{cms_base}{pages[name]}"' not in html:
-                raise RuntimeError(f"Missing Pages CMS edit link for {name}")
+            check_page(root / "site", name)
