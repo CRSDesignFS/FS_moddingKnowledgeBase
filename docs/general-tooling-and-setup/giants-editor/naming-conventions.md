@@ -2,6 +2,8 @@
 ---
 # Naming Conventions
 
+Naming conventions should be consistent between Blender, Giants Editor and XML. This is to allow for ease of traceability. 
+
 For any and all objects in the Scenegraph, the following are examples of good practice for naming conventions: 
 
 ## Persisted Objects
@@ -19,7 +21,7 @@ For any and all objects in the Scenegraph, the following are examples of good pr
 ## Numbering
 
 - Giants Editor does not enforce unique naming of objects, unless the object is animated. However adding a sensible numbering system to any repeated object is good practice particularly on repeated objects. For example, a map will likely reuse the same fence or wall object multiple times, and so if there are any errors identified with individual sections of these objects, having a unique name will help to debug any issues. 
-- Example of numbering: *ieldGate7Bar\_14ft\_01, fieldGate7Bar\_14ft\_02*
+- Example of numbering: f*ieldGate7Bar\_14ft\_01, fieldGate7Bar\_14ft\_02*
 
 ## Level of Detail
 
