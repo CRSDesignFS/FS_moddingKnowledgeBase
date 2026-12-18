@@ -14,9 +14,24 @@ For any and all objects in the Scenegraph, the following are examples of good pr
 ## Transient Objects
 
 - Using block capitals for transient objects visually highlights them in the Scenegraph, allowing them to standout from persisted objects. This makes it more obvious when these objects are present, and so they can be addressed accordingly.
-- Example of transient object naming: SHEDTEST01
+- Example of transient object naming: *SHEDTEST01*
 
 ## Numbering
 
 - Giants Editor does not enforce unique naming of objects, unless the object is animated. However adding a sensible numbering system to any repeated object is good practice particularly on repeated objects. For example, a map will likely reuse the same fence or wall object multiple times, and so if there are any errors identified with individual sections of these objects, having a unique name will help to debug any issues. 
-- Example of numbering: *fieldGate7Bar\_14ft\_02*
+- Example of numbering: *ieldGate7Bar\_14ft\_01, fieldGate7Bar\_14ft\_02*
+
+## Level of Detail
+
+- Suffixes are applied to object names in order to distinguish between different levels of detail. Objects that don't have LODs applied do not have a suffix. These suffixes are usually in block capitals, to make them more visible. 
+- Example of LOD suffixes: *wallSegment01\_LOD0*, *wallSegment01\_LOD1*
+
+## Collision Meshes
+
+- Suffixes are applied to object names in order to distinguish between the main object itself, and the collision for that object.  Collisions are rendered by the game engine, and so simplified versions of the main object mesh should be made to reduce the cost to render. These suffixes are usually in block capitals, to make them more visible.
+- Example of collision suffixes: *stoneBarnComplex01\_COL*
+
+## Material Variations
+
+- Identical objects with different materials should be differentiated by applying a material name suffix. As with number, this just helps further identify the object in any debug scenario. The name of the suffix should match the blender material name.
+- Example of material variation suffixes: *wall\_stoneBlocks\_mat*, *wall\_redBricks\_mat*
