@@ -52,7 +52,7 @@ def guide_directory(entries, depth=0):
                 lines.append("    " * (depth - 2) + f"- **{label}**")
             lines.extend(guide_directory(child, depth + 1))
         else:
-            lines.append("    " * max(0, depth - 3) + f"- [{label}]({child})")
+            lines.append("    " * max(0, depth - 2) + f"- [{label}]({child})")
     return lines
 
 
