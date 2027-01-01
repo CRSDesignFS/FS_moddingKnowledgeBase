@@ -4,6 +4,7 @@ import json
 import re
 import subprocess
 import sys
+from sync_guides import sync
 
 root = Path(__file__).resolve().parent
 cms_base = "https://app.pagescms.org/github/CRSDesignFS/FS_moddingKnowledgeBase/main/file/"
@@ -34,7 +35,7 @@ def read_navigation(entries, pages, folders=()):
 
 
 pages = {}
-cms = json.loads((root / ".pages.yml").read_text(encoding="utf8"))
+cms = sync(root)
 navigation = read_navigation(cms["content"], pages)
 
 

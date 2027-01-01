@@ -18,13 +18,33 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m pip install "mkdocs>=1.6,<2" "mkdocs-material>=9.6,<10"
+      - run: python test_sync_guides.py
       - run: python build_docs.py
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           path: site
-  deploy:
+  sync-cms:
     needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Commit only the validated CMS directory
+        run: |
+          python sync_guides.py
+          git diff --quiet -- .pages.yml && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Sync public guide navigation" -- .pages.yml
+          git push origin HEAD:main
+  deploy:
+    needs: [build, sync-cms]
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
