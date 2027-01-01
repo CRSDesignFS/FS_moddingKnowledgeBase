@@ -38,6 +38,32 @@ cms = json.loads((root / ".pages.yml").read_text(encoding="utf8"))
 navigation = read_navigation(cms["content"], pages)
 
 
+def guide_directory(entries, depth=0):
+    """List only reviewed CMS pages, in the same order as the sidebar."""
+    lines = []
+    for item in entries:
+        (label, child), = item.items()
+        if child == "index.md":
+            continue
+        if isinstance(child, list):
+            if depth < 2:
+                lines.extend(["", "#" * (depth + 2) + " " + label, ""])
+            else:
+                lines.append("    " * (depth - 2) + f"- **{label}**")
+            lines.extend(guide_directory(child, depth + 1))
+        else:
+            lines.append("    " * max(0, depth - 3) + f"- [{label}]({child})")
+    return lines
+
+
+def homepage(body, entries):
+    # Keep the CMS-editable introduction and contributor credits separate.
+    credits = re.search(r"^## (?:\*\*)?Contributors(?:\*\*)?\s*$", body, re.M)
+    split = credits.start() if credits else len(body)
+    directory = "\n".join(guide_directory(entries)).strip()
+    return "\n\n".join(part for part in (body[:split].rstrip(), directory, body[split:]) if part)
+
+
 def stage_pages(content):
     for name, slug in pages.items():
         source = root / name
@@ -47,6 +73,8 @@ def stage_pages(content):
         target.parent.mkdir(parents=True, exist_ok=True)
         # Keep the editor button out of the source Markdown and the CMS editor.
         body = source.read_text(encoding="utf-8-sig").rstrip()
+        if name == "index.md":
+            body = homepage(body, navigation)
         button = f'<a class="md-button" href="{cms_base}{slug}">Edit in Pages CMS</a>'
         target.write_text(f"{body}\n\n---\n\n{button}\n", encoding="utf8")
 
@@ -61,6 +89,11 @@ def check_page(site, name):
     if f'href="{cms_base}{pages[name]}"' not in html:
         raise RuntimeError(f"Missing Pages CMS edit link for {name}")
     if name == "index.md":
+        # Sidebar links cannot satisfy this check. Inspect the article alone.
+        article = html.split("<article", 1)[-1].split("</article>", 1)[0]
+        for guide in pages:
+            if guide != name and f'href="{guide[:-3]}/"' not in article:
+                raise RuntimeError(f"Missing homepage guide link for {guide}")
         # GitHub Pages serves this file at both / and /index.html.
         # Only redirect the directory request, preserving search and anchor links.
         redirect = (
