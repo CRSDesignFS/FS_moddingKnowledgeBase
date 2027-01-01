@@ -360,6 +360,19 @@
       "type": "group",
       "items": [
         {
+          "name": "vehicles-and-tools-seed-drills",
+          "label": "Seed Drills",
+          "type": "file",
+          "path": "docs/vehicles-and-tools/seed-drills.md",
+          "fields": [
+            {
+              "name": "body",
+              "label": "Page content",
+              "type": "rich-text"
+            }
+          ]
+        },
+        {
           "name": "vehicles-and-tools-modelling",
           "label": "Modelling",
           "type": "file",
