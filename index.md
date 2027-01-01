@@ -40,6 +40,7 @@
 
 ## Vehicles and Tools
 
+- [Seed Drills](docs/vehicles-and-tools/seed-drills.md)
 - [Modelling](docs/vehicles-and-tools/modelling.md)
 - [UV Mapping](docs/vehicles-and-tools/uv-mapping.md)
 - [Materials and Textures](docs/vehicles-and-tools/materials-and-textures.md)
